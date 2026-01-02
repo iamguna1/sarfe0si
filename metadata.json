@@ -1,0 +1,7 @@
+{
+  "name": "SARFAESI Data Extractor",
+  "description": "A specialized legal and financial document extraction engine for loan recovery proceedings (SARFAESI), designed with zero-inference strict compliance mode.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
